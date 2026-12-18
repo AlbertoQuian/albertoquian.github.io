@@ -16,7 +16,7 @@ Sitio web personal de Alberto Quian — PhD en Investigación en Medios de Comun
 └── assets/
     ├── css/style.css   # Estilos del sitio (incluye la versión móvil, ≤768 px)
     ├── js/nav.js       # Menú ☰ de la barra compacta en móvil
-    └── img/            # Imágenes (og.png, expo_esf.jpg)
+    └── img/            # Imágenes (og.png, expo_esf.jpg, cartel_atlas.webp)
 ```
 
 ## Tecnología
